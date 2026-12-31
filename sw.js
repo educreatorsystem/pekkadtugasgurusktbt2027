@@ -1,5 +1,5 @@
 // Tukar nombor versi ini setiap kali ikon atau fail lain dikemas kini.
-const CACHE = 'pek-kad-v1';
+const CACHE = 'pek-kad-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-48.png'];
 
 self.addEventListener('install', e => {
