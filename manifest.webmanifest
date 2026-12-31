@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Pek Kad Tugas Guru SK Taman Bukit Tiram 2027",
+  "short_name": "Pek Kad Tugas Guru",
+  "description": "Cari nama guru dan koyakkan pek kad untuk melihat tugas tahun 2027.",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d9281f",
+  "theme_color": "#d9281f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
